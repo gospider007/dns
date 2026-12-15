@@ -3,7 +3,7 @@ module github.com/gospider007/dns
 go 1.27.0
 
 require (
-	github.com/gospider007/tools v0.0.0-20261123060518-0588e63b1fa6
+	github.com/gospider007/tools v0.0.0-20261215060554-dcd477ad1b9d
 	golang.org/x/net v0.65.0
 )
 
